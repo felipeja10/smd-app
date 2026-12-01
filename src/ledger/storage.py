@@ -26,6 +26,7 @@ def read_csv(path: Path) -> list[Transaction]:
             for row in csv.DictReader(f)
         ]
 
+
 def find_account(session: Session, name: str) -> Account | None:
     """The account with this name, or None if there is none."""
     return session.scalars(select(Account).where(Account.name == name)).first()
@@ -54,6 +55,7 @@ def import_csv(session: Session, path: Path) -> int:
         )
     session.commit()
     return len(transactions)
+
 
 def to_transaction(row: TransactionRow) -> Transaction:
     """The Transaction stored in one row of the table `transactions`."""
