@@ -222,3 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 *.db
+ledger.db.pre-account-id.bak
