@@ -221,5 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ledger db
 *.db
 ledger.db.pre-account-id.bak
