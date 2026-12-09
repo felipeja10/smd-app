@@ -91,6 +91,7 @@ def test_delete_a_transaction(client):
     response = client.get("/api/transactions/1")
     assert response.status_code == 404
 
+
 FRONTEND = "http://localhost:5500"
 
 
